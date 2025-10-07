@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printed & Multi-Color Thermals for the Whole Family | WarmthWows</title>
+    <meta name="description" content="Cozy, anti-odor, stretch thermals in prints & colors for men, women, kids & toddlers. Warmth that wows. Shop 10+ colors and modern prints today!">
+    <meta name="author" content="WarmthWows">
+    
+    <meta property="og:title" content="Printed & Multi-Color Thermals for the Whole Family | WarmthWows">
+    <meta property="og:description" content="Cozy, anti-odor, stretch thermals in prints & colors for men, women, kids & toddlers. Warmth that wows.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Printed & Multi-Color Thermals | WarmthWows">
+    <meta name="twitter:description" content="Beat the cold, not your style. 10+ colors and modern prints for the whole family.">
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png">
+    
+    <link rel="canonical" href="https://yourdomain.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: 220 85% 55%;
+            --primary-foreground: 0 0% 100%;
+            --secondary: 210 40% 96.1%;
+            --secondary-foreground: 222.2 47.4% 11.2%;
+            --accent: 340 75% 55%;
+            --accent-foreground: 0 0% 100%;
+            --destructive: 0 84.2% 60.2%;
+            --muted: 210 40% 96.1%;
+            --muted-foreground: 215.4 16.3% 46.9%;
+            --card: 0 0% 100%;
+            --card-foreground: 222.2 84% 4.9%;
+            --border: 214.3 31.8% 91.4%;
+            --background: 0 0% 100%;
+            --foreground: 222.2 84% 4.9%;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: hsl(var(--foreground));
+            background: hsl(var(--background));
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Announcement Bar */
+        .announcement-bar {
+            background: linear-gradient(135deg, hsl(var(--primary)), hsl(340 75% 55%));
+            color: hsl(var(--primary-foreground));
+            padding: 0.75rem 1rem;
+            text-align: center;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, hsl(var(--primary)), hsl(260 55% 68%));
+            color: hsl(var(--primary-foreground));
+            min-height: 100vh;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            padding: 5rem 0;
+            position: relative;
+            z-index: 10;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .hero-text h1 {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+        }
+
+        .hero-text p {
+            font-size: clamp(1.125rem, 2vw, 1.5rem);
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+        }
+
+        .badge {
+            background: hsl(var(--secondary));
+            color: hsl(var(--secondary-foreground));
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 0.875rem 2rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            border-radius: 0.5rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: hsl(var(--secondary));
+            color: hsl(var(--secondary-foreground));
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: hsl(var(--primary-foreground));
+            border: 2px solid hsl(var(--primary-foreground));
+        }
+
+        .btn-outline:hover {
+            background: hsl(var(--primary-foreground));
+            color: hsl(var(--primary));
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: hsl(var(--primary-foreground));
+        }
+
+        .btn-ghost:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .color-swatches {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .color-swatch {
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .color-swatch:hover {
+            transform: scale(1.1);
+        }
+
+        .color-swatch.active {
+            border: 4px solid hsl(var(--primary-foreground));
+        }
+
+        .hero-image {
+            position: relative;
+            max-width: 32rem;
+            margin: 0 auto;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .floating-badge {
+            position: absolute;
+            background: hsl(var(--primary-foreground));
+            color: hsl(var(--primary));
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 0.875rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Section Styles */
+        section {
+            padding: 6rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.25rem;
+            color: hsl(var(--muted-foreground));
+            max-width: 42rem;
+            margin: 0 auto;
+        }
+
+        .bg-muted {
+            background: hsl(var(--muted));
+        }
+
+        /* Cards */
+        .card {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            border-radius: 1rem;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Grid Layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid-2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Feature Icons */
+        .feature-icon {
+            width: 4rem;
+            height: 4rem;
+            border-radius: 50%;
+            background: hsl(var(--accent) / 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+
+        /* Color Playground */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .color-option {
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .color-circle {
+            width: 3.5rem;
+            height: 3.5rem;
+            border-radius: 50%;
+            border: 2px solid hsl(var(--border));
+            margin: 0 auto 0.5rem;
+            transition: transform 0.2s;
+        }
+
+        .color-option:hover .color-circle {
+            transform: scale(1.1);
+        }
+
+        .color-option.active .color-circle {
+            border: 4px solid hsl(var(--primary));
+        }
+
+        .print-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .print-btn {
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 0.5rem;
+            border: 2px solid hsl(var(--border));
+            background: hsl(var(--background));
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .print-btn.active {
+            background: hsl(var(--primary));
+            color: hsl(var(--primary-foreground));
+            border-color: hsl(var(--primary));
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 1.5rem;
+            text-align: left;
+        }
+
+        th {
+            font-weight: 700;
+            border-bottom: 2px solid hsl(var(--border));
+        }
+
+        tbody tr {
+            border-bottom: 1px solid hsl(var(--border));
+        }
+
+        tbody tr:nth-child(even) {
+            background: hsl(var(--muted) / 0.3);
+        }
+
+        /* Accordion */
+        .accordion {
+            max-width: 48rem;
+            margin: 0 auto;
+        }
+
+        .accordion-item {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .accordion-trigger {
+            width: 100%;
+            padding: 1.5rem;
+            text-align: left;
+            font-size: 1.125rem;
+            font-weight: 600;
+            background: none;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .accordion-content-inner {
+            padding: 0 1.5rem 1.5rem;
+            color: hsl(var(--muted-foreground));
+        }
+
+        .accordion-item.active .accordion-content {
+            max-height: 500px;
+        }
+
+        /* Footer */
+        footer {
+            background: hsl(var(--card));
+            border-top: 1px solid hsl(var(--border));
+            padding: 3rem 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        footer h3, footer h4 {
+            margin-bottom: 1rem;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        footer a {
+            color: hsl(var(--muted-foreground));
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: hsl(var(--foreground));
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            background: hsl(var(--muted));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .social-link:hover {
+            background: hsl(var(--accent));
+            color: hsl(var(--accent-foreground));
+        }
+
+        /* Email Form */
+        .email-form {
+            display: flex;
+            gap: 0.5rem;
+            max-width: 28rem;
+            margin: 0 auto;
+        }
+
+        .email-input {
+            flex: 1;
+            padding: 0.875rem 1rem;
+            border: 1px solid hsl(var(--border));
+            border-radius: 0.5rem;
+            font-size: 1rem;
+        }
+
+        /* Size Selector */
+        .size-selector {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .size-btn {
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 0.5rem;
+            border: 2px solid hsl(var(--border));
+            background: hsl(var(--background));
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .size-btn.active {
+            background: hsl(var(--primary));
+            color: hsl(var(--primary-foreground));
+            border-color: hsl(var(--primary));
+        }
+
+        /* Thermometer Visual */
+        .thermometer {
+            height: 1rem;
+            background: linear-gradient(to right, #fbbf24, #f97316, #3b82f6);
+            border-radius: 9999px;
+            margin-bottom: 2rem;
+        }
+
+        .thermometer-labels {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 1rem;
+        }
+
+        .thermometer-label {
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .color-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .hero-content {
+                padding: 3rem 0;
+            }
+            
+            section {
+                padding: 3rem 0;
+            }
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+            padding: 1rem 1.5rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+            z-index: 9999;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        Launch Offer: 15% off for early birds • Free size exchange in 7 days
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Warmth That Wows.</h1>
+                    <p>Printed & multi-color thermals for Men, Women, Kids & Toddlers.</p>
+                    
+                    <div class="badges">
+                        <span class="badge">✨ Anti-Odor</span>
+                        <span class="badge">🌊 4-Way Stretch</span>
+                        <span class="badge">⚡ Ultra-Soft Inside</span>
+                    </div>
+
+                    <div class="cta-buttons">
+                        <a href="#color-playground" class="btn btn-primary">Shop Printed</a>
+                        <a href="#color-playground" class="btn btn-outline">Shop Plain</a>
+                        <a href="#sizing" class="btn btn-ghost">Size Guide</a>
+                    </div>
+
+                    <div>
+                        <p style="font-size: 0.875rem; opacity: 0.8; margin-bottom: 0.5rem;">Try a color:</p>
+                        <div class="color-swatches" id="hero-swatches">
+                            <div class="color-swatch active" style="background-color: hsl(200, 85%, 60%);" data-color="Sky Blue"></div>
+                            <div class="color-swatch" style="background-color: hsl(340, 75%, 55%);" data-color="Pink"></div>
+                            <div class="color-swatch" style="background-color: hsl(260, 55%, 68%);" data-color="Lavender"></div>
+                            <div class="color-swatch" style="background-color: hsl(45, 90%, 55%);" data-color="Mustard"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=800&fit=crop" alt="Modern printed thermal top">
+                    <div class="floating-badge" style="top: -1rem; right: -1rem;">15% OFF</div>
+                    <div class="floating-badge" style="bottom: -1rem; left: -1rem; animation-delay: 1s;">Free Exchange</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Change Section -->
+    <section class="bg-muted">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Change?</h2>
+                <p>Old-school thermals haven't evolved. We're changing that.</p>
+            </div>
+
+            <div class="grid-2" style="max-width: 80rem; margin: 0 auto;">
+                <div class="card" style="border-color: hsl(var(--destructive) / 0.2);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 3rem; height: 3rem; border-radius: 50%; background: hsl(var(--destructive) / 0.1); display: flex; align-items: center; justify-content: center; color: hsl(var(--destructive));">✗</div>
+                        <h3 style="font-size: 1.5rem; font-weight: 800;">Old-School Thermals</h3>
+                    </div>
+                    <ul style="list-style: none;">
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; color: hsl(var(--muted-foreground));">✗ Only black, grey, white</li>
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; color: hsl(var(--muted-foreground));">✗ Plain & boring design</li>
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; color: hsl(var(--muted-foreground));">✗ Itchy seams that irritate</li>
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; color: hsl(var(--muted-foreground));">✗ One-style-fits-none approach</li>
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; color: hsl(var(--muted-foreground));">✗ Limited size range</li>
+                        <li style="display: flex; gap: 0.75rem; color: hsl(var(--muted-foreground));">✗ Lose shape after few washes</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="background: linear-gradient(135deg, hsl(var(--accent) / 0.1), hsl(var(--accent) / 0.05)); border-color: hsl(var(--accent));">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 3rem; height: 3rem; border-radius: 50%; background: hsl(var(--accent) / 0.2); display: flex; align-items: center; justify-content: center; color: hsl(var(--accent));">✓</div>
+                        <h3 style="font-size: 1.5rem; font-weight: 800;">Our Thermals</h3>
+                    </div>
+                    <ul style="list-style: none;">
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; font-weight: 600;">✓ 10+ vibrant colors & prints</li>
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; font-weight: 600;">✓ Modern, stylish designs</li>
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; font-weight: 600;">✓ Flatlock seams (no itch!)</li>
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; font-weight: 600;">✓ Cozy, breathable, stretch fit</li>
+                        <li style="display: flex; gap: 0.75rem; margin-bottom: 1rem; font-weight: 600;">✓ Full size range (1-2Y to 3XL)</li>
+                        <li style="display: flex; gap: 0.75rem; font-weight: 600;">✓ Built to last, wash after wash</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Highlights -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>What Makes Us Different</h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="card" style="text-align: center;">
+                    <div class="feature-icon">🔥</div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Heat-Lock Knit</h3>
+                    <p style="color: hsl(var(--muted-foreground));">Advanced fabric technology traps warmth without bulk</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="feature-icon">💪</div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">4-Way Stretch</h3>
+                    <p style="color: hsl(var(--muted-foreground));">Moves with you through every activity</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="feature-icon">💧</div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Moisture-Wicking</h3>
+                    <p style="color: hsl(var(--muted-foreground));">Stays dry and comfortable all day</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="feature-icon">🌿</div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Anti-Odor</h3>
+                    <p style="color: hsl(var(--muted-foreground));">Stay fresh even after long wear</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="feature-icon">✂️</div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Flatlock Seams</h3>
+                    <p style="color: hsl(var(--muted-foreground));">Zero irritation, pure comfort</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div class="feature-icon">🧺</div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Easy Care</h3>
+                    <p style="color: hsl(var(--muted-foreground));">Machine-wash, tumble dry, stays perfect</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Color & Print Playground -->
+    <section id="color-playground" style="background: linear-gradient(135deg, hsl(200 85% 98%), hsl(260 55% 98%));">
+        <div class="container">
+            <div class="section-header">
+                <h2>Color & Print Playground</h2>
+                <p>Mix and match to find your perfect thermal</p>
+            </div>
+
+            <div class="grid-2" style="max-width: 80rem; margin: 0 auto; align-items: center;">
+                <div>
+                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">Choose Your Color</h3>
+                    <div class="color-grid" id="color-selector">
+                        <div class="color-option active" data-color="Sky Blue" data-value="hsl(200, 85%, 60%)">
+                            <div class="color-circle" style="background-color: hsl(200, 85%, 60%);"></div>
+                            <span style="font-size: 0.75rem;">Sky Blue</span>
+                        </div>
+                        <div class="color-option" data-color="Pink" data-value="hsl(340, 75%, 55%)">
+                            <div class="color-circle" style="background-color: hsl(340, 75%, 55%);"></div>
+                            <span style="font-size: 0.75rem;">Pink</span>
+                        </div>
+                        <div class="color-option" data-color="Lavender" data-value="hsl(260, 55%, 68%)">
+                            <div class="color-circle" style="background-color: hsl(260, 55%, 68%);"></div>
+                            <span style="font-size: 0.75rem;">Lavender</span>
+                        </div>
+                        <div class="color-option" data-color="Olive" data-value="hsl(85, 30%, 45%)">
+                            <div class="color-circle" style="background-color: hsl(85, 30%, 45%);"></div>
+                            <span style="font-size: 0.75rem;">Olive</span>
+                        </div>
+                        <div class="color-option" data-color="Mustard" data-value="hsl(45, 90%, 55%)">
+                            <div class="color-circle" style="background-color: hsl(45, 90%, 55%);"></div>
+                            <span style="font-size: 0.75rem;">Mustard</span>
+                        </div>
+                        <div class="color-option" data-color="Cherry Red" data-value="hsl(355, 85%, 50%)">
+                            <div class="color-circle" style="background-color: hsl(355, 85%, 50%);"></div>
+                            <span style="font-size: 0.75rem;">Cherry Red</span>
+                        </div>
+                        <div class="color-option" data-color="Charcoal" data-value="hsl(0, 0%, 13%)">
+                            <div class="color-circle" style="background-color: hsl(0, 0%, 13%);"></div>
+                            <span style="font-size: 0.75rem;">Charcoal</span>
+                        </div>
+                        <div class="color-option" data-color="Black" data-value="hsl(0, 0%, 0%)">
+                            <div class="color-circle" style="background-color: hsl(0, 0%, 0%);"></div>
+                            <span style="font-size: 0.75rem;">Black</span>
+                        </div>
+                        <div class="color-option" data-color="Off-White" data-value="hsl(30, 15%, 95%)">
+                            <div class="color-circle" style="background-color: hsl(30, 15%, 95%);"></div>
+                            <span style="font-size: 0.75rem;">Off-White</span>
+                        </div>
+                        <div class="color-option" data-color="Grey" data-value="hsl(0, 0%, 70%)">
+                            <div class="color-circle" style="background-color: hsl(0, 0%, 70%);"></div>
+                            <span style="font-size: 0.75rem;">Heather Grey</span>
+                        </div>
+                    </div>
+
+                    <h3 style="font-size: 1.5rem; font-weight: 800; margin: 2rem 0 1rem;">Add a Print</h3>
+                    <div class="print-buttons" id="print-selector">
+                        <button class="print-btn active" data-print="Solid">Solid</button>
+                        <button class="print-btn" data-print="Micro-Dots">Micro-Dots</button>
+                        <button class="print-btn" data-print="Alpine Stripes">Alpine Stripes</button>
+                        <button class="print-btn" data-print="Geometric">Geometric</button>
+                    </div>
+
+                    <div class="card" style="margin-top: 2rem;">
+                        <h4 style="font-weight: 700; margin-bottom: 1rem;">Your Selection</h4>
+                        <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+                            <span class="badge" id="selected-color">Sky Blue</span>
+                            <span class="badge" id="selected-print">Solid</span>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%;" onclick="addToCart()">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div style="text-align: center;">
+                    <div class="card" style="max-width: 28rem; margin: 0 auto;">
+                        <div style="aspect-ratio: 1; border-radius: 0.75rem; overflow: hidden; position: relative;">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=600&fit=crop" alt="Thermal preview" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div id="color-overlay" style="position: absolute; inset: 0; mix-blend-mode: color; background-color: hsl(200, 85%, 60%); opacity: 0.7; transition: all 0.5s;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Sizing -->
+    <section id="sizing" class="bg-muted">
+        <div class="container">
+            <div class="section-header">
+                <h2>Family Sizing & Fit</h2>
+                <p>From toddlers to plus sizes — we've got everyone covered</p>
+            </div>
+
+            <div style="max-width: 64rem; margin: 0 auto;">
+                <div class="card" style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Toddlers</h3>
+                    <div class="size-selector">
+                        <button class="size-btn">1-2Y</button>
+                        <button class="size-btn">2-4Y</button>
+                        <button class="size-btn">4-6Y</button>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Kids</h3>
+                    <div class="size-selector">
+                        <button class="size-btn">6-8Y</button>
+                        <button class="size-btn">8-10Y</button>
+                        <button class="size-btn">10-12Y</button>
+                        <button class="size-btn">12-14Y</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Adults</h3>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">2XL</button>
+                        <button class="size-btn">3XL</button>
+                    </div>
+                </div>
+
+                <div class="grid-3" style="margin-top: 3rem;">
+                    <div class="card" style="text-align: center;">
+                        <div class="feature-icon">👨‍👩‍👧‍👦</div>
+                        <h4 style="font-weight: 700; margin-bottom: 0.5rem;">Inclusive Sizing</h4>
+                        <p style="font-size: 0.875rem; color: hsl(var(--muted-foreground));">From 1-2Y toddlers to 3XL adults, everyone finds their fit</p>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <div class="feature-icon">📏</div>
+                        <h4 style="font-weight: 700; margin-bottom: 0.5rem;">Fit Finder Quiz</h4>
+                        <p style="font-size: 0.875rem; color: hsl(var(--muted-foreground)); margin-bottom: 1rem;">Answer 3 quick questions to get your perfect size match</p>
+                        <button class="btn" style="padding: 0.5rem 1rem; font-size: 0.875rem; border: 2px solid hsl(var(--border));">Take Quiz</button>
+                    </div>
+                    <div class="card" style="text-align: center;">
+                        <div class="feature-icon">🔄</div>
+                        <h4 style="font-weight: 700; margin-bottom: 0.5rem;">Easy Exchanges</h4>
+                        <p style="font-size: 0.875rem; color: hsl(var(--muted-foreground));">Free size exchange within 7 days, no questions asked</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warmth Levels -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>Choose Your Warmth</h2>
+                <p>Choose Lite/Core/Arctic to match your winter</p>
+            </div>
+
+            <div style="max-width: 64rem; margin: 0 auto;">
+                <div style="margin-bottom: 4rem;">
+                    <div class="thermometer"></div>
+                    <div class="thermometer-labels">
+                        <div class="thermometer-label">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🌡️</div>
+                            <p style="font-weight: 700;">Lite</p>
+                            <p style="font-size: 0.875rem; color: hsl(var(--muted-foreground));">15–20°C</p>
+                        </div>
+                        <div class="thermometer-label">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🌡️</div>
+                            <p style="font-weight: 700;">Core</p>
+                            <p style="font-size: 0.875rem; color: hsl(var(--muted-foreground));">5–15°C</p>
+                        </div>
+                        <div class="thermometer-label">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🌡️</div>
+                            <p style="font-weight: 700;">Arctic</p>
+                            <p style="font-size: 0.875rem; color: hsl(var(--muted-foreground));">−5–5°C</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-3">
+                    <div class="card" style="background: linear-gradient(135deg, rgba(251, 191, 36, 0.2), rgba(249, 115, 22, 0.2));">
+                        <div class="feature-icon">🌡️</div>
+                        <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">Lite</h3>
+                        <p style="font-size: 1.125rem; font-weight: 600; color: hsl(var(--accent)); margin-bottom: 0.5rem;">15–20°C</p>
+                        <p style="color: hsl(var(--muted-foreground));">Everyday indoor comfort</p>
+                    </div>
+                    <div class="card" style="background: linear-gradient(135deg, rgba(249, 115, 22, 0.2), rgba(239, 68, 68, 0.2));">
+                        <div class="feature-icon">🌡️</div>
+                        <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">Core</h3>
+                        <p style="font-size: 1.125rem; font-weight: 600; color: hsl(var(--accent)); margin-bottom: 0.5rem;">5–15°C</p>
+                        <p style="color: hsl(var(--muted-foreground));">Chilly mornings, outdoor errands</p>
+                    </div>
+                    <div class="card" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(168, 85, 247, 0.2));">
+                        <div class="feature-icon">🌡️</div>
+                        <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">Arctic</h3>
+                        <p style="font-size: 1.125rem; font-weight: 600; color: hsl(var(--accent)); margin-bottom: 0.5rem;">−5–5°C</p>
+                        <p style="color: hsl(var(--muted-foreground));">Layer up for serious cold</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It's Made -->
+    <section class="bg-muted">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It's Made</h2>
+                <p>Azo-free dyes • OEKO-TEX® certified fabrics • Low-waste cutting</p>
+            </div>
+
+            <div class="grid-2" style="max-width: 80rem; margin: 0 auto; align-items: center;">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=800&h=800&fit=crop" alt="Sustainable textile factory" style="width: 100%; height: auto; border-radius: 1rem; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);">
+                </div>
+
+                <div>
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="width: 3.5rem; height: 3.5rem; flex-shrink: 0; border-radius: 50%; background: hsl(var(--accent) / 0.1); display: flex; align-items: center; justify-content: center; font-size: 1.75rem;">🌿</div>
+                            <div>
+                                <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">Azo-Free Dyes</h3>
+                                <p style="color: hsl(var(--muted-foreground));">Safe for skin, gentle on environment</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="width: 3.5rem; height: 3.5rem; flex-shrink: 0; border-radius: 50%; background: hsl(var(--accent) / 0.1); display: flex; align-items: center; justify-content: center; font-size: 1.75rem;">🛡️</div>
+                            <div>
+                                <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">OEKO-TEX® Certified</h3>
+                                <p style="color: hsl(var(--muted-foreground));">Tested for harmful substances</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="width: 3.5rem; height: 3.5rem; flex-shrink: 0; border-radius: 50%; background: hsl(var(--accent) / 0.1); display: flex; align-items: center; justify-content: center; font-size: 1.75rem;">✂️</div>
+                            <div>
+                                <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">Low-Waste Cutting</h3>
+                                <p style="color: hsl(var(--muted-foreground));">Efficient patterns reduce fabric waste</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p style="margin-top: 1.5rem; font-size: 1.125rem; color: hsl(var(--muted-foreground));">
+                        We're committed to producing thermals that are as kind to the planet as they are to your skin. Every garment is crafted with sustainable practices and tested rigorously for safety.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compare Table -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>Side by Side</h2>
+                <p>See how we stack up against traditional thermals</p>
+            </div>
+
+            <div class="card" style="max-width: 64rem; margin: 0 auto; overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th style="text-align: center; background: hsl(var(--destructive) / 0.05);">
+                                <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                                    <span style="color: hsl(var(--destructive));">✗</span>
+                                    Old School
+                                </div>
+                            </th>
+                            <th style="text-align: center; background: hsl(var(--accent) / 0.05);">
+                                <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                                    <span style="color: hsl(var(--accent));">✓</span>
+                                    Our Thermals
+                                </div>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="font-weight: 600;">Look</td>
+                            <td style="text-align: center; color: hsl(var(--muted-foreground)); background: hsl(var(--destructive) / 0.05);">Plain black/grey/white only</td>
+                            <td style="text-align: center; font-weight: 600; background: hsl(var(--accent) / 0.05);">10+ colors & modern prints</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Comfort</td>
+                            <td style="text-align: center; color: hsl(var(--muted-foreground)); background: hsl(var(--destructive) / 0.05);">Stiff, restrictive fit</td>
+                            <td style="text-align: center; font-weight: 600; background: hsl(var(--accent) / 0.05);">4-way stretch, moves with you</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Odor</td>
+                            <td style="text-align: center; color: hsl(var(--muted-foreground)); background: hsl(var(--destructive) / 0.05);">Gets smelly quickly</td>
+                            <td style="text-align: center; font-weight: 600; background: hsl(var(--accent) / 0.05);">Anti-odor technology</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Seams</td>
+                            <td style="text-align: center; color: hsl(var(--muted-foreground)); background: hsl(var(--destructive) / 0.05);">Itchy, irritating</td>
+                            <td style="text-align: center; font-weight: 600; background: hsl(var(--accent) / 0.05);">Flatlock no-itch seams</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Sizes</td>
+                            <td style="text-align: center; color: hsl(var(--muted-foreground)); background: hsl(var(--destructive) / 0.05);">Limited range</td>
+                            <td style="text-align: center; font-weight: 600; background: hsl(var(--accent) / 0.05);">1-2Y to 3XL (everyone)</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Colors/Prints</td>
+                            <td style="text-align: center; color: hsl(var(--muted-foreground)); background: hsl(var(--destructive) / 0.05);">3 boring colors</td>
+                            <td style="text-align: center; font-weight: 600; background: hsl(var(--accent) / 0.05);">10 colors + 4 print options</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Care</td>
+                            <td style="text-align: center; color: hsl(var(--muted-foreground)); background: hsl(var(--destructive) / 0.05);">Shrinks, loses shape</td>
+                            <td style="text-align: center; font-weight: 600; background: hsl(var(--accent) / 0.05);">Machine-wash, keeps shape</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="bg-muted">
+        <div class="container">
+            <div class="section-header">
+                <h2>Questions?</h2>
+                <p>Everything you need to know about our thermals</p>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <span>Will these shrink after washing?</span>
+                        <span>▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            Our thermals are pre-shrunk and maintain their shape wash after wash. We recommend washing in cold water and tumble dry on low for best results.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <span>Do the colors fade?</span>
+                        <span>▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            We use high-quality, azo-free dyes with excellent colorfastness. The colors stay vibrant even after multiple washes. Always wash dark colors separately for the first few washes.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <span>What if the size doesn't fit?</span>
+                        <span>▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            We offer free size exchanges within 7 days of delivery. Simply contact our support team and we'll arrange a quick exchange. No questions asked!
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <span>Are these safe for sensitive skin?</span>
+                        <span>▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            Yes! All our fabrics are OEKO-TEX® certified, meaning they're tested for harmful substances. The flatlock seams prevent irritation, making them perfect for sensitive skin.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <span>What's the fabric composition?</span>
+                        <span>▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            Our thermals are made from a premium blend of cotton, polyester, and spandex for the perfect balance of warmth, stretch, and breathability. The exact blend varies by warmth level (Lite/Core/Arctic).
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <span>How long does shipping take?</span>
+                        <span>▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            We typically ship within 1-2 business days. Delivery takes 3-5 business days for most locations in India. Express shipping options are available at checkout.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <span>Can I layer these under regular clothes?</span>
+                        <span>▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            Absolutely! Our thermals are designed to be slim-fitting and smooth, making them perfect as a base layer under your everyday outfits without adding bulk.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                        <span>Do you offer bulk/family packs?</span>
+                        <span>▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            Yes! We offer family pack discounts when you buy 4+ pieces. The discount is automatically applied at checkout. Perfect for outfitting the whole family!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section style="background: linear-gradient(135deg, hsl(var(--primary)), hsl(260 55% 68%)); color: hsl(var(--primary-foreground)); position: relative; overflow: hidden;">
+        <div style="position: absolute; inset: 0; opacity: 0.05; background-image: repeating-linear-gradient(45deg, transparent, transparent 35px, currentColor 35px, currentColor 36px);"></div>
+        
+        <div class="container" style="position: relative; z-index: 10;">
+            <div style="max-width: 48rem; margin: 0 auto; text-align: center;">
+                <h2 style="font-size: clamp(2rem, 4vw, 3.75rem); font-weight: 800; margin-bottom: 1rem;">
+                    Upgrade Your Everyday Layer
+                </h2>
+                <p style="font-size: clamp(1.25rem, 2vw, 1.5rem); margin-bottom: 2rem; opacity: 0.9;">
+                    More colors. More comfort. More you.
+                </p>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 3rem;">
+                    <a href="#color-playground" class="btn btn-primary" style="font-size: 1.125rem; padding: 0.875rem 2rem;">
+                        Shop Printed
+                    </a>
+                    <a href="#color-playground" class="btn btn-outline" style="font-size: 1.125rem; padding: 0.875rem 2rem;">
+                        Shop Plain
+                    </a>
+                </div>
+
+                <div style="max-width: 28rem; margin: 0 auto;">
+                    <p style="font-size: 0.875rem; opacity: 0.8; margin-bottom: 1rem;">
+                        Get launch alerts & exclusive early-bird offers
+                    </p>
+                    <form class="email-form" onsubmit="handleEmailSubmit(event)">
+                        <input type="email" class="email-input" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary">Join</button>
+                    </form>
+                    <p style="font-size: 0.75rem; opacity: 0.6; margin-top: 1rem;">
+                        We respect your privacy. Unsubscribe anytime.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">WarmthWows</h3>
+                    <p style="font-size: 0.875rem; color: hsl(var(--muted-foreground));">
+                        Beat the cold, not your style.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="font-weight: 700;">Help & Support</h4>
+                    <ul>
+                        <li><a href="#sizing">Size Guide</a></li>
+                        <li><a href="#">Care Guide</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="font-weight: 700;">Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="font-weight: 700; margin-bottom: 1rem;">Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="mailto:hello@example.com" class="social-link" aria-label="Email">✉️</a>
+                        <a href="tel:+911234567890" class="social-link" aria-label="Phone">📞</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="border-top: 1px solid hsl(var(--border)); margin: 2rem 0; padding-top: 2rem;">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-size: 0.875rem; color: hsl(var(--muted-foreground));">
+                    <p>© 2025 WarmthWows. All rights reserved.</p>
+                    <div style="display: flex; gap: 1.5rem;">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script>
+        // Hero Color Swatches
+        document.querySelectorAll('#hero-swatches .color-swatch').forEach(swatch => {
+            swatch.addEventListener('click', function() {
+                document.querySelectorAll('#hero-swatches .color-swatch').forEach(s => s.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Color Playground
+        document.querySelectorAll('#color-selector .color-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('#color-selector .color-option').forEach(o => o.classList.remove('active'));
+                this.classList.add('active');
+                
+                const color = this.dataset.color;
+                const value = this.dataset.value;
+                document.getElementById('selected-color').textContent = color;
+                document.getElementById('color-overlay').style.backgroundColor = value;
+            });
+        });
+
+        // Print Selector
+        document.querySelectorAll('#print-selector .print-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('#print-selector .print-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const print = this.dataset.print;
+                document.getElementById('selected-print').textContent = print;
+            });
+        });
+
+        // Size Buttons
+        document.querySelectorAll('.size-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.parentElement.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Accordion
+        function toggleAccordion(trigger) {
+            const item = trigger.parentElement;
+            const wasActive = item.classList.contains('active');
+            
+            document.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('active'));
+            
+            if (!wasActive) {
+                item.classList.add('active');
+            }
+        }
+
+        // Add to Cart
+        function addToCart() {
+            showToast('Added to cart! 🎉');
+        }
+
+        // Email Form
+        function handleEmailSubmit(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('.email-input').value;
+            showToast('Thanks for joining! We\'ll keep you updated. 📧');
+            e.target.reset();
+        }
+
+        // Toast Notification
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
